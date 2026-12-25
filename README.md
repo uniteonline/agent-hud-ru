@@ -6,7 +6,7 @@
 
 > **Русскоязычный zero-dependency MIT-набор для [Agent HUD](https://github.com/jazzenchen/agent-hud-open)** — популярного десктопного HUD-монитора квот, расхода токенов, стоимости и живых сессий для **Claude Code, OpenAI Codex, Antigravity, Cursor, DeepSeek Harness, OpenCode и ещё 23+ ИИ-агентов**.
 >
-> **Русский интерфейс для upstream:** наша полная русская локализация (`ru.json` на 2 100+ строк + правильные русские склонения CLDR + `README.ru.md` + фикс переполнения массива `EXTRA` в `agent-hud-l10n`) отправлена в официальный репозиторий `jazzenchen/agent-hud-open` и доступна в форке [`uniteonline/agent-hud-open`](https://github.com/uniteonline/agent-hud-open).
+> **Русский интерфейс для upstream:** наша полная русская локализация (`ru.json` на 2 214 строк + правильные русские склонения CLDR + `README.ru.md` + фикс переполнения массива `EXTRA` в `agent-hud-l10n`) отправлена в официальный репозиторий `jazzenchen/agent-hud-open` ([PR #346](https://github.com/jazzenchen/agent-hud-open/pull/346) и [PR #347](https://github.com/jazzenchen/agent-hud-open/pull/347)) и доступна в форке [`uniteonline/agent-hud-open`](https://github.com/uniteonline/agent-hud-open).
 > **Подробный гайд на русском (мониторинг квот, настройка без VPN и живой баланс в HUD):** [Agent HUD на русском →](https://modelseed.dev/blog/agent-hud-na-russkom-monitoring-claude-code-codex/?utm_source=github&utm_medium=readme&utm_campaign=agent-hud-ru)
 > **API без VPN в РФ (Claude Sonnet 5.6 / Opus 5.6 / GPT-6.2 / DeepSeek V4.1 · СБП):** [Получить 200+ бесплатных тест-кредитов Modelseed →](https://console.modelseed.dev/sign-up?tool=agent-hud-ru&utm_source=github&utm_medium=readme&utm_campaign=agent-hud-ru)
 
