@@ -2,13 +2,14 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-b4e348.svg)](LICENSE)
 [![Node.js 18+ Zero Deps](https://img.shields.io/badge/Node.js-18%2B%200%20deps-38bdf8.svg)](package.json)
-[![Upstream: jazzenchen/agent-hud-open](https://img.shields.io/badge/Upstream-jazzenchen%2Fagent--hud--open%20(Apache--2.0)-a78bfa.svg)](https://github.com/jazzenchen/agent-hud-open)
+[![Merged in Agent HUD v0.7.21](https://img.shields.io/badge/Upstream-Merged%20in%20v0.7.21%20(PR%20%23346%20%2F%20%23347)-22c55e.svg)](https://github.com/jazzenchen/agent-hud-open/releases/tag/v0.7.21)
 
-> **Русскоязычный zero-dependency MIT-набор для [Agent HUD](https://github.com/jazzenchen/agent-hud-open)** — популярного десктопного HUD-монитора квот, расхода токенов, стоимости и живых сессий для **Claude Code, OpenAI Codex, Antigravity, Cursor, DeepSeek Harness, OpenCode и ещё 23+ ИИ-агентов**.
+> 🎉 **Официально принято в upstream (`Agent HUD v0.7.21`)!** Наша полная русская локализация (`ru.json` на 2 214 строк + правильные русские склонения CLDR + `README.ru.md` + фикс выхода за границы массива `EXTRA` в Rust-крейте `agent-hud-l10n`) официально влита в `main` [`jazzenchen/agent-hud-open`](https://github.com/jazzenchen/agent-hud-open) ([PR #346](https://github.com/jazzenchen/agent-hud-open/pull/346) и [PR #347](https://github.com/jazzenchen/agent-hud-open/pull/347)) и вышла первым пунктом официального релиза **[`v0.7.21`](https://github.com/jazzenchen/agent-hud-open/releases/tag/v0.7.21)**.
 >
-> **Русский интерфейс для upstream:** наша полная русская локализация (`ru.json` на 2 214 строк + правильные русские склонения CLDR + `README.ru.md` + фикс переполнения массива `EXTRA` в `agent-hud-l10n`) отправлена в официальный репозиторий `jazzenchen/agent-hud-open` ([PR #346](https://github.com/jazzenchen/agent-hud-open/pull/346) и [PR #347](https://github.com/jazzenchen/agent-hud-open/pull/347)) и доступна в форке [`uniteonline/agent-hud-open`](https://github.com/uniteonline/agent-hud-open).
-> **Подробный гайд на русском (мониторинг квот, настройка без VPN и живой баланс в HUD):** [Agent HUD на русском →](https://modelseed.dev/blog/agent-hud-na-russkom-monitoring-claude-code-codex/?utm_source=github&utm_medium=readme&utm_campaign=agent-hud-ru)
-> **API без VPN в РФ (Claude Sonnet 5.6 / Opus 5.6 / GPT-6.2 / DeepSeek V4.1 · СБП):** [Получить 200+ бесплатных тест-кредитов Modelseed →](https://console.modelseed.dev/sign-up?tool=agent-hud-ru&utm_source=github&utm_medium=readme&utm_campaign=agent-hud-ru)
+> **Назначение `agent-hud-ru`:** официальный русскоязычный zero-dependency MIT-компаньон к Agent HUD `v0.7.21+` — за 10 секунд проверяет локальных агентов (`Claude Code`, `Codex`, `Antigravity`, `OpenCode`) и настраивает работу без VPN в РФ с автоматическим отображением живого баланса в HUD.
+> **Нужен готовый Windows-клиент всё-в-одном?** [Modelseed Desktop v0.4.1](https://modelseed.dev/downloads/?utm_source=github&utm_medium=readme&utm_campaign=agent-hud-ru) (плавающий Agent HUD, Алиса AI-поддержка, 1-клик настройка CLI, автообновления Ed25519 — **при первом входе дарим случайный бонус $0.50–$1.00**).
+> **Подробный гайд на русском:** [Agent HUD на русском →](https://modelseed.dev/blog/agent-hud-na-russkom-monitoring-claude-code-codex/?utm_source=github&utm_medium=readme&utm_campaign=agent-hud-ru)
+> **API без VPN в РФ (Claude Sonnet/Opus 5.6 · GPT-6.3 Astra · DeepSeek V4.1 · СБП / USDT):** [Получить 200+ бесплатных тест-кредитов Modelseed →](https://console.modelseed.dev/sign-up?tool=agent-hud-ru&utm_source=github&utm_medium=readme&utm_campaign=agent-hud-ru)
 
 ---
 
