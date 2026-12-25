@@ -1,0 +1,29 @@
+{
+  "name": "agent-hud-ru",
+  "version": "0.1.0",
+  "description": "Русскоязычный MIT-набор для Agent HUD: проверка совместимости API-релеев (Modelseed / New API / OpenRouter / Ollama), автоконфигурация Claude Code / Codex / OpenCode / DeepSeek и быстрая установка на Windows/macOS",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "agent-hud-ru": "./bin/agent-hud-ru.mjs"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "doctor": "node bin/agent-hud-ru.mjs doctor",
+    "relay-check": "node bin/agent-hud-ru.mjs relay-check"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "agent-hud",
+    "claude-code",
+    "codex",
+    "opencode",
+    "deepseek",
+    "ai-agents",
+    "quota-monitor",
+    "russian",
+    "new-api"
+  ]
+}
